@@ -22,9 +22,12 @@ namespace YTSubConverter.Shared.Formats.Ass
             AnchorPoint = AssDocument.GetAnchorPoint(item.GetInt("Alignment"));
         }
 
+        public AssStyle() { }
+
         public string Name
         {
             get;
+            set;
         }
 
         public string Font
@@ -80,11 +83,13 @@ namespace YTSubConverter.Shared.Formats.Ass
         public Color OutlineColor
         {
             get;
+            set;
         }
 
         public float OutlineThickness
         {
             get;
+            set;
         }
 
         public bool OutlineIsBox
@@ -111,6 +116,7 @@ namespace YTSubConverter.Shared.Formats.Ass
         public AnchorPoint AnchorPoint
         {
             get;
+            set;
         }
 
         public override string ToString()

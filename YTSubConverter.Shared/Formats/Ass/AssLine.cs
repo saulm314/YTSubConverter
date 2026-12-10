@@ -30,6 +30,8 @@ namespace YTSubConverter.Shared.Formats.Ass
             lastSection.Duration = End - Start - lastSection.StartOffset;
         }
 
+        public AssStyle Style { get; set; }
+
         public int Layer { get; set; }
 
         public int Alpha { get; set; } = 255;
